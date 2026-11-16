@@ -1,0 +1,41 @@
+# Physical Dice
+
+Some players roll real dice: electronic dice such as Pixels that report their result to Foundry, or ordinary dice whose results they type in with Foundry's manual entry. Dicer works alongside both. It animates those rolls with 3D dice showing the real results (or not, if you prefer), marks their chat cards, and keeps rolling by hand working for every die that is not physical, even within one roll.
+
+## How Dicer treats a roll from physical dice
+
+Foundry lets each die type use a different method (**Configure Settings → Core → Dice**): Foundry's random roll, manual entry, an electronic dice module such as Pixels, or **Dicer: roll by hand**. When a roll's dice came from manual entry or an electronic dice module, Dicer treats them as physical dice:
+
+- By default the roll is animated like any other: 3D dice roll and land on the results your physical dice gave.
+- Its chat card gets a dice mark. Its tooltip names where the dice came from, for example "Rolled with physical dice (Pixels)".
+
+## Choose how physical rolls look
+
+**Rolls from physical dice** (each player, in **Configure Settings → Dicer** under General) decides what you see:
+
+| Choice | What happens |
+| --- | --- |
+| **Animate and mark the card** (default) | The 3D dice roll, and the chat card gets the physical dice mark. |
+| **Animate** | The 3D dice roll; no mark on the card. |
+| **Mark the card, no 3D dice** | The chat card gets the mark, and Dicer skips the 3D dice for the roll. |
+
+This is a choice for your own screen: each player picks what they see.
+
+## Mixed rolls
+
+A roll can mix physical and virtual dice, for example a d20 from Pixels and damage dice rolled by Foundry. A mixed roll is always animated, even with **Mark the card, no 3D dice**. Only a roll whose dice all came from physical dice skips the 3D dice.
+
+## Electronic dice and rolling by hand
+
+You can use electronic dice and Dicer's rolling by hand at the same time. A die type set to Pixels (or another electronic dice module that uses Foundry's own dice form) stays with it, and Dicer rolls the other dice by hand.
+
+- A roll that mixes both throws Dicer's dice by hand first, then shows Foundry's form for the electronic dice, which your dice fill in.
+- **Require rolling by hand** never takes a die type away from an electronic dice module.
+- An electronic dice module with a dialog of its own (rather than Foundry's form) still turns Dicer's hand rolls off, with one warning in the browser console.
+
+Manual entry is different: **Require rolling by hand** does switch dice set to manual entry over to Dicer, and gives them back when it is turned off. See [Rolling by hand](Rolling-by-Hand).
+
+## Good to know
+
+- How trustworthy a result is depends on its source, not on Dicer: manual entry and electronic dice report their results from the player's computer, just as a hand throw does.
+- To see fewer 3D dice for other reasons, see [Roll filters](Roll-Filters).
