@@ -1,6 +1,6 @@
 # Dicer
 
-Dicer is a lightweight 3D dice module for Foundry VTT v14. Every roll in chat is thrown as real 3D dice that tumble across the table with physics, in sync for every player, and the chat card waits until the dice land. It replaces Dice So Nice: modules that talk to Dice So Nice keep working, and dice sets made for Dice So Nice show up in Dicer too.
+Dicer is a lightweight 3D dice module for Foundry VTT v14. Every roll in chat is thrown as real 3D dice that tumble across the table with physics, in sync for every player, and the chat card waits until the dice land. It is an alternative to [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice), with thanks to Dice So Nice and its contributors: modules that talk to Dice So Nice keep working, and dice sets made for Dice So Nice show up in Dicer too.
 
 ## Highlights
 

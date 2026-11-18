@@ -1,6 +1,8 @@
 # Dice So Nice Compatibility
 
-Dicer replaces Dice So Nice (DSN). It gives other packages a `game.dice3d` object with the DSN API, fires the same `diceSoNice*` hooks, honours the same chat message flags and hides roll messages with the same `dsn-hide` class, so most systems and modules that talk to Dice So Nice work without changes. This page covers running Dicer instead of DSN, what is supported, which surveyed packages work, the known gaps, and how to integrate a module. For Dicer's own additions (roll areas, inside flares, previews, the benchmark) see [API](API).
+> **Thanks to Dice So Nice.** Dicer exists thanks to [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice) by JDW, Simone and its contributors ([source on GitLab](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)). Everything on this page is Dicer reimplementing Dice So Nice's public API so that packages built for it keep working.
+
+Dicer is an alternative to Dice So Nice (DSN). It gives other packages a `game.dice3d` object with the DSN API, fires the same `diceSoNice*` hooks, honours the same chat message flags and hides roll messages with the same `dsn-hide` class, so most systems and modules that talk to Dice So Nice work without changes. This page covers running Dicer instead of DSN, what is supported, which surveyed packages work, the known gaps, and how to integrate a module. For Dicer's own additions (roll areas, inside flares, previews, the benchmark) see [API](API).
 
 ## Do not run both
 
