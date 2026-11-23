@@ -4,25 +4,23 @@ Instead of letting the computer roll, you can grab your dice with the mouse, sha
 
 ## Turn it on
 
-Rolling by hand is off by default. Two settings decide whether you throw:
+Rolling by hand is off by default. You turn it on in **Configure Settings → Dicer → Roll filters**, in the **Roll by hand** columns:
 
-- **Who may roll by hand** (world, GM): **Everyone** (the default), **Trusted players and GMs**, **GMs only** or **Nobody**. Everyone else's dice roll automatically.
-- **Roll by hand** (each player): **Off** (the default), **Ask each time** or **Always**.
+- **All rolls** (each player): **Off** (the default), **Ask each time** or **Always**, for every roll you make.
+- **Initiative**, **During combat**, **Damage** and **Big rolls** can each have their own choice, which wins over **All rolls**: throw everything but initiative, or throw only your damage. See [Roll filters](Roll-Filters#roll-by-hand).
+
+One world setting decides who may throw at all: **Who may roll by hand** (GM): **Everyone** (the default), **Trusted players and GMs**, **GMs only** or **Nobody**. Everyone else's dice roll automatically.
 
 With **Ask each time**, a **Roll by hand?** dialog appears on each roll, naming it, with **Throw by hand** and **Roll automatically**. When several rolls come at once (a GM rolling initiative for a group, say), it also offers **Throw the rest automatically**, which rolls this one and the rest of the group automatically.
 
-The GM can also turn on **Require rolling by hand**: every player allowed to roll by hand always throws, whatever their own setting says.
-
-### Only some kinds of roll
-
-To throw your checks yourself but let initiative, damage, rolls during combat or big rolls roll on their own, open **Configure Settings → Dicer → Roll filters** and set that kind's **Roll by hand** to **No**. Those rolls then roll automatically, with no prompt and no throw screen, and their 3D dice still show. The GM can set a world default, and **Require rolling by hand** still makes every roll a throw. See [Roll filters](Roll-Filters#roll-by-hand-per-kind-of-roll).
+The GM can also turn on **Require rolling by hand**: every player allowed to roll by hand always throws, whatever they chose. A kind of roll the GM sets to **Off** in the world default column of Roll filters is exempt for everyone, the GM included (the NPCs' initiative, say).
 
 ### Which dice are thrown
 
-Dicer uses Foundry's own dice configuration (**Configure Settings → Core → Dice**). A die whose method is **Dicer: roll by hand** is thrown by hand.
+Dicer uses Foundry's own dice configuration (**Configure Settings → Core → Dice**). A die whose method is **Dicer: roll by hand** goes through Dicer, which throws it by hand when the roll's choice says so.
 
-- With **Ask each time** or **Always**, if no die is set to Dicer yet, Dicer sets every die for you. After that the Dice window decides: set a die back to another method and Dicer leaves it alone. If you set only some dice to Dicer yourself, only those are thrown.
-- **Off** removes only the entries Dicer set for you. A die you set to Dicer yourself stays, and is still thrown by hand (with no prompt).
+- With **Ask each time** or **Always** anywhere (for **All rolls** or a kind), if no die is set to Dicer yet, Dicer sets every die for you. After that the Dice window decides: set a die back to another method and Dicer leaves it alone. If you set only some dice to Dicer yourself, only those are thrown.
+- With everything **Off**, Dicer removes the entries it set for you. A die you set to Dicer yourself stays, but rolls automatically like any other.
 - **Require rolling by hand** sets every die to Dicer, even one set to another method such as manual entry. The other method comes back when it is turned off. Dice set to an electronic dice module stay with it (see [Physical dice](Physical-Dice)).
 
 ## How to throw
@@ -49,7 +47,7 @@ A roll that starts within 3 seconds of your hand throw landing (a flat check for
 
 ### The chat card mark
 
-A roll thrown by hand gets a small hand mark on its chat card. Its tooltip says **Rolled by hand**, how many dice rolled automatically, **Rolled automatically (no throw)**, or **Thrown automatically after your hand throw**.
+A roll thrown by hand gets a small hand mark on its chat card. Its tooltip says **Rolled by hand**, how many dice rolled automatically, **Rolled automatically (no throw)**, or **Thrown automatically after your hand throw**. A roll whose choice is **Off** is not a hand roll and gets no mark.
 
 ## What other players see
 
@@ -99,13 +97,12 @@ Turn it off with **Grab and toss landed dice** (each player, under General).
 
 ## Settings
 
-In **Configure Settings → Dicer**, under Rolling by hand unless noted.
+In **Configure Settings → Dicer**, under Rolling by hand unless noted. Which rolls you throw is chosen in the **Roll filters** window (see above).
 
 | Setting | Who | What it does |
 | --- | --- | --- |
-| **Roll by hand** | Each player | **Off**, **Ask each time** or **Always**. |
 | **Who may roll by hand** | World (GM) | **Everyone**, **Trusted players and GMs**, **GMs only** or **Nobody**. |
-| **Require rolling by hand** | World (GM) | Players allowed to roll by hand always do. |
+| **Require rolling by hand** | World (GM) | Players allowed to roll by hand always do, except for kinds the world default in Roll filters sets to Off. |
 | **Hand roll time limit (seconds)** | World (GM) | 10 to 300 seconds, 60 by default. |
 | **Replay hand throws** | Each player | See other players' throws exactly as thrown. |
 | **Throw follow-up rolls automatically** | Each player | Rolls right after a hand throw are thrown for you. |

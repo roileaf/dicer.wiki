@@ -1,6 +1,6 @@
 # Roll Filters
 
-Not every roll needs 3D dice. The **Roll filters** window lets each player choose which kinds of rolls they see as 3D dice: initiative, roll tables, rolls during combat, damage, other players' rolls, blind and private rolls, and big rolls. The GM sets a world default, and each player can follow it or make their own choice. Players who roll by hand can also choose, per kind of roll, which ones they throw themselves.
+Not every roll needs 3D dice. The **Roll filters** window lets each player choose which kinds of rolls they see as 3D dice: initiative, roll tables, rolls during combat, damage, other players' rolls, blind and private rolls, and big rolls. The GM sets a world default, and each player can follow it or make their own choice. The same window is where you turn on rolling by hand, for all rolls or only some kinds.
 
 ## Open the window
 
@@ -43,21 +43,40 @@ The window has a **You** column for every player, and a **World default (GM)** c
 
 With nothing chosen anywhere, every roll is shown.
 
-## Roll by hand, per kind of roll
+## Roll by hand
 
-If you [roll by hand](Rolling-by-Hand), the window also decides which kinds of roll you throw yourself. Next to the **3D dice** columns is a **Roll by hand** group, with the same **You** and **World default (GM)** columns:
+The window is also where you choose which rolls you [throw by hand](Rolling-by-Hand). Next to the **3D dice** columns is a **Roll by hand** group, with the same **You** and **World default (GM)** columns. Each choice is one of:
 
-- **Yes**: rolls of this kind are thrown by hand, as your **Roll by hand** setting says.
-- **No**: rolls of this kind roll automatically: no **Roll by hand?** prompt and no throw screen. Their 3D dice still show. With **Physics decides the result** on, the dice are thrown for you and the faces that land up are the result; otherwise Foundry picks the numbers.
-- **Default** (players only, shown with the world's choice, for example "Default (Yes)"): follow the GM.
+- **Off**: the roll rolls automatically. Its 3D dice still show. With **Physics decides the result** on, the dice are thrown for you and the faces that land up are the result; otherwise Foundry picks the numbers.
+- **Ask each time**: a **Roll by hand?** prompt lets you choose for each roll.
+- **Always**: you throw the roll yourself.
 
-So you can throw your checks and attacks yourself, and let initiative or damage roll on their own.
+### All rolls
 
-- The choice exists for **Initiative**, **During combat**, **Damage** and **Big rolls**. Roll tables and blind and private rolls have none: Dicer only recognizes them once their chat card exists, after the dice are thrown.
-- A roll that belongs to several kinds rolls automatically when any one of them says **No**. A **Yes** on damage does not bring back the throw while **During combat** says **No**.
-- Your own choice wins over the world default. The GM's **Require rolling by hand** wins over both: every roll is thrown.
+The first row, **All rolls**, sets it for every roll you make. It is Off until you or the GM change it. (Before 1.4.5 this was the **Roll by hand** setting in the settings list; your choice there was kept.)
+
+### A kind of its own
+
+**Initiative**, **During combat**, **Damage** and **Big rolls** can each have their own choice, which wins over **All rolls** in either direction:
+
+- **All rolls**: Always, **Initiative**: Off. You throw everything except initiative.
+- **All rolls**: Off, **Damage**: Always. You throw only your damage.
+
+Left on **Default**, a kind follows **All rolls**. The label shows what that is, for example "Default (Always)".
+
+- A roll that belongs to several kinds takes the most cautious choice made for them: **Off** first, then **Ask each time**, then **Always**. Kinds left on Default do not count.
+- Roll tables and blind and private rolls have no choice of their own: Dicer only recognizes them once their chat card exists, after the dice are thrown.
 - Damage is recognized in systems that give damage its own kind of roll (such as Pathfinder 2e and D&D 5e).
-- It only matters when you roll by hand; with **Roll by hand** off, nothing changes.
+
+### You and the world default
+
+- **World default (GM)**: the GM's choice, for **All rolls** and for each kind (a kind can stay **As "All rolls"**). It applies wherever a player leaves **Default**.
+- **You**: your own choice wins over the world default, row by row. The world's choice for a kind wins over your own **All rolls**, until you set that kind yourself.
+- **Who may roll by hand** still decides who can throw at all.
+
+### With Require rolling by hand
+
+When the GM turns on **Require rolling by hand**, every roll is thrown and the players' own choices do not count, with one exception: a kind the **world default** sets to **Off** is exempt, for everyone. A GM can require hand rolls and still let the NPCs' initiative roll itself, by setting **Initiative** to Off in the **World default (GM)** column.
 
 ## Good to know
 

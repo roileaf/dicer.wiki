@@ -22,7 +22,7 @@ Button: **Edit trigger rules**. Choose which effects, sounds and macros fire for
 
 ### Roll filters
 
-Button: **Roll filters**. Choose which kinds of roll you see as 3D dice: **Initiative**, **Roll tables**, **During combat**, **Damage**, **Other players' rolls**, **Blind and private rolls** and **Big rolls**. Each can be **Show**, **Only my own** or **Skip**, and **A big roll has more dice than** sets what counts as big (10 unless changed). Your choices are per player; the GM also sets a **World default (GM)** column, which applies wherever a player leaves **Default**. For players who roll by hand, a **Roll by hand** choice (**Yes** or **No**) for **Initiative**, **During combat**, **Damage** and **Big rolls** decides which kinds are thrown by hand; a kind set to **No** rolls automatically, its dice still shown. See [Roll filters](Roll-Filters).
+Button: **Roll filters**. Choose which kinds of roll you see as 3D dice: **Initiative**, **Roll tables**, **During combat**, **Damage**, **Other players' rolls**, **Blind and private rolls** and **Big rolls**. Each can be **Show**, **Only my own** or **Skip**, and **A big roll has more dice than** sets what counts as big (10 unless changed). Your choices are per player; the GM also sets a **World default (GM)** column, which applies wherever a player leaves **Default**. The window also holds **Roll by hand**: **All rolls** (**Off**, **Ask each time** or **Always**) and a choice of their own for **Initiative**, **During combat**, **Damage** and **Big rolls**, which wins over it. See [Roll filters](Roll-Filters).
 
 ### Your pet
 
@@ -150,9 +150,8 @@ See [Pets](Pets).
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
-| **Roll by hand** | Per device | Off | Grab, shake and throw your own dice: the face that lands up is the result. **Off**, **Ask each time** or **Always**. To throw only some dice by hand, set them to "Dicer: roll by hand" in Foundry's **Dice** settings (Core). |
 | **Who may roll by hand** | World (GM) | Everyone | **Everyone**, **Trusted players and GMs**, **GMs only** or **Nobody**. Everyone else's dice roll automatically. |
-| **Require rolling by hand** | World (GM) | Off | Players allowed to roll by hand always do, whatever their own setting. |
+| **Require rolling by hand** | World (GM) | Off | Players allowed to roll by hand always do, whatever they chose under Roll filters. A kind of roll the world default there sets to **Off** is exempt. |
 | **Hand roll time limit (seconds)** | World (GM) | 60 | How long a player has to throw (10 to 300). After that the dice roll automatically. |
 | **Replay hand throws** | Per device | On | Shows other players' hand throws exactly as they threw them. Off shows a normal throw of the same result. |
 | **Throw follow-up rolls automatically** | Per device | On | A roll that starts within 3 seconds of your hand throw landing (a flat check, an automatic damage roll) is thrown for you, with no second throw screen. |
