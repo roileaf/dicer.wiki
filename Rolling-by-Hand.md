@@ -13,6 +13,10 @@ With **Ask each time**, a **Roll by hand?** dialog appears on each roll, naming 
 
 The GM can also turn on **Require rolling by hand**: every player allowed to roll by hand always throws, whatever their own setting says.
 
+### Only some kinds of roll
+
+To throw your checks yourself but let initiative, damage, rolls during combat or big rolls roll on their own, open **Configure Settings → Dicer → Roll filters** and set that kind's **Roll by hand** to **No**. Those rolls then roll automatically, with no prompt and no throw screen, and their 3D dice still show. The GM can set a world default, and **Require rolling by hand** still makes every roll a throw. See [Roll filters](Roll-Filters#roll-by-hand-per-kind-of-roll).
+
 ### Which dice are thrown
 
 Dicer uses Foundry's own dice configuration (**Configure Settings → Core → Dice**). A die whose method is **Dicer: roll by hand** is thrown by hand.

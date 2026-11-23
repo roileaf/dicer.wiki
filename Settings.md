@@ -22,7 +22,7 @@ Button: **Edit trigger rules**. Choose which effects, sounds and macros fire for
 
 ### Roll filters
 
-Button: **Roll filters**. Choose which kinds of roll you see as 3D dice: **Initiative**, **Roll tables**, **During combat**, **Damage**, **Other players' rolls**, **Blind and private rolls** and **Big rolls**. Each can be **Show**, **Only my own** or **Skip**, and **A big roll has more dice than** sets what counts as big (10 unless changed). Your choices are per player; the GM also sets a **World default (GM)** column, which applies wherever a player leaves **Default**. See [Roll filters](Roll-Filters).
+Button: **Roll filters**. Choose which kinds of roll you see as 3D dice: **Initiative**, **Roll tables**, **During combat**, **Damage**, **Other players' rolls**, **Blind and private rolls** and **Big rolls**. Each can be **Show**, **Only my own** or **Skip**, and **A big roll has more dice than** sets what counts as big (10 unless changed). Your choices are per player; the GM also sets a **World default (GM)** column, which applies wherever a player leaves **Default**. For players who roll by hand, a **Roll by hand** choice (**Yes** or **No**) for **Initiative**, **During combat**, **Damage** and **Big rolls** decides which kinds are thrown by hand; a kind set to **No** rolls automatically, its dice still shown. See [Roll filters](Roll-Filters).
 
 ### Your pet
 
