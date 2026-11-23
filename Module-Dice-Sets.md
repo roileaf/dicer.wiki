@@ -15,6 +15,18 @@ Not listed: colour sets a module marked as hidden, and Dice So Nice's own stock 
 
 <!-- screenshot: the theme browser on the Module dice filter with a TRS set selected -->
 
+## Dice from modules that are not active
+
+A module's dice normally need the module to be active in the world. The GM can load them without that: in the theme browser, press **Installed dice**. The window lists the installed modules that add dice but are off in this world. Tick one and its dice load for everyone, under **Module dice**, while the module itself stays off. Dice you untick go away at the next reload.
+
+What can be ticked:
+
+- **A module that only adds dice** (dice sets like The Rollsmith's). Its dice load at once.
+- **A module that does more than add dice**, such as an adventure pack that comes with its own dice (Paizo's adventure packs with The Rollsmith's dice, for example the SF2e Playtest Deluxe Adventure Pack or Seven Dooms for Sandpoint). Dicer loads only its dice: the rest of the module stays off. No wrapper add-on is needed.
+- **A Dice So Nice add-on** that requires Dice So Nice, so Foundry will not let you activate it (Dice Soup, Handyfon's Dice Addiction, Doomsong Dice, Lordu's dice, or a loader add-on such as the SF2e Playtest Dice Wrapper). Tick it and reload: Dicer runs its code so its dice show up. Its stylesheets and translations are not loaded.
+
+Modules Dicer cannot load this way stay greyed out, with the reason. Activate those to use their dice.
+
 ## Try a set with Throw
 
 **Throw** rolls one of each die with the set on the table, with its own models and faces. Only you see it.
@@ -68,7 +80,7 @@ Some sets have no colours of their own: their whole look is in the models (Gold 
 
 ## If a set does not show up
 
-- Check that the module providing it is active in your world.
+- Check that the module providing it is active in your world, or ticked by the GM under **Installed dice** (see above).
 - Make sure Dice So Nice itself is not active: Dicer stays inactive while it is. See [Dice So Nice compatibility](Dice-So-Nice-Compatibility).
 - Reopen the theme browser; a set a module registered after you opened it shows on the next refresh.
 

@@ -56,7 +56,7 @@ Select a theme and press **Use as my default**. That theme is now your dice, and
 
 The detail panel then shows **Your default** with a star. To go back to having no choice of your own, pick **My default** in **Use this theme for** and press **Clear**: your dice then follow the world default (if your GM set one) or Dicer's default.
 
-Players who cannot see a roll's result (a blind roll, a whisper, a ghost die) never see your theme: they see a neutral die.
+Players who cannot see a roll's result (a blind roll, a whisper, a ghost die) see a neutral die, not your theme. The GM can change that with **Themed ghost dice** (see [Settings](Settings)): ghost dice then wear your own default look, numbers blank. They never show a character's theme or a damage theme, so the look says who rolled and nothing about the roll.
 
 ## Use a theme for one die type, kind of roll, character or damage type
 
@@ -125,6 +125,10 @@ The world default theme is what players' dice use when they have not chosen a th
 **Lock player looks** (in **Configure Settings → Dicer**) makes players' dice always use the world default, whatever they chose. It needs a world default theme, does not affect GMs, and a roll or damage type that names its own colorset or theme still gets it. While the lock is on, players see **Your GM has set everyone's dice.** in the browser and cannot change their choices.
 
 Deleting the world theme that is the world default also clears the world default, so players go back to their own dice.
+
+## Themes from other modules
+
+A module can bring its own themes and give actors default dice (a necromancer and their thralls, for example). Its themes show among all themes, tagged with the module's name. You cannot change them, but you can duplicate one into **My themes**, and the GM can make one the world default. A default a module gives an actor is never saved to the actor: any choice a player or the GM makes for that actor wins. Module authors: see [API](API#themes-from-your-module).
 
 ## Module dice
 

@@ -58,6 +58,7 @@ Button: **Run the dice benchmark**. Throws a few test rolls on your screen only 
 | **Dice look button on actor sheets** | Per device | On | Adds a **Dice look** button to the sheets of actors you own; it opens the theme browser for that actor. |
 | **Maximum dice per message** | World (GM) | 20 | Dice beyond this number in one message are not thrown (1 to 100). |
 | **Show ghost dice for hidden rolls** | World (GM) | Off | Players see neutral, blank dice when a whispered roll or their own blind roll is hidden from them. This shows that a hidden roll happened, never its result. |
+| **Themed ghost dice** | World (GM) | Off | Ghost dice wear the roller's own dice look instead of neutral grey. Their numbers stay blank, and the look never follows the actor or the damage type, but it does show who rolled. Needs **Show ghost dice for hidden rolls**. Dice thrown by hand keep the grey ghosts. |
 | **Show chat messages immediately** | World (GM) | Off | Roll messages appear in chat at once instead of waiting for the dice to land. The dice still animate. |
 | **Hide initiative until the dice land** | World (GM) | On | In the combat tracker, a rolled initiative stays hidden until its dice have landed. |
 | **Lock player looks** | World (GM) | Off | Players' dice always use the world default theme, whatever they chose. Needs a world default theme (set in the theme browser). GMs are not affected, and a roll or damage type that names its own colours or theme still does. |
@@ -173,7 +174,7 @@ See [Roll areas](Roll-Areas).
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
-| **Chat dice tray** | Per device | On | A row of dice under the chat box: click a die to add it, right-click to remove it, hold for more, then **Roll**. Hidden while the Dice Tray module is active. |
+| **Chat dice tray** | Per device | On | A row of dice under the chat box: click a die to add it, right-click to remove it, hold for more, then **Roll**. Hidden while another module's dice tray is on (Dice Tray, or PF2e HUD's dice panel); each player is asked once which tray to keep. See [Chat dice tray](Chat-Dice-Tray). |
 | **Dice tray** | Per device | On | A **Dice tray** button in the token controls for free rolls by hand. It only shows if you may roll by hand. |
 
 The chat dice tray's own choices (which dice show, the helper buttons, the modifier) are set with its gear button and saved per player. See [Chat dice tray](Chat-Dice-Tray).

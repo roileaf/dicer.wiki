@@ -72,7 +72,7 @@ Your choices are saved with your Foundry user, so they follow you to any device.
 ## Turning it off
 
 - **Chat dice tray** (each player, in **Configure Settings → Dicer** under Chat and dice trays) turns the tray off.
-- The tray hides itself while the **Dice Tray** module is active, so you never get two trays.
+- The tray stays hidden while another module's dice tray is on (**Dice Tray**, or **PF2e HUD**'s dice panel), so you never get two trays. Each player is asked once which one they want: **Use Dicer's chat dice bar** turns the other tray off, **Keep …** turns Dicer's off. Nothing changes until you choose. You are asked again after a Dicer update unless you tick **Don't show this again**. With Force Client Settings active, the GM can apply the choice to everyone, as a default players can change or locked.
 - Like the rest of Dicer, it is not shown while Dice So Nice is active.
 
 The **Dice tray** window under the token controls is a different, smaller tray for free hand throws; see [Rolling by hand](Rolling-by-Hand).

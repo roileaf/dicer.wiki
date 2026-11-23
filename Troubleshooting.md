@@ -15,7 +15,7 @@ Work through these in order:
 
 This is usually on purpose:
 
-- **Hidden rolls.** A blind roll, a GM-only roll or a whisper you are not part of shows you no dice, no effects and no pet reaction, so nothing gives away the result. If the GM turns on **Show ghost dice for hidden rolls**, you see neutral blank dice instead, which tell you a hidden roll happened but never its result.
+- **Hidden rolls.** A blind roll, a GM-only roll or a whisper you are not part of shows you no dice, no effects and no pet reaction, so nothing gives away the result. If the GM turns on **Show ghost dice for hidden rolls**, you see neutral blank dice instead, which tell you a hidden roll happened but never its result. With **Themed ghost dice** also on, those blank dice wear the roller's own dice look, so you can tell who rolled, never what.
 - **Roll filters.** Your **Roll filters** (or the GM's world default) may skip some kinds of roll, such as initiative, roll tables, other players' rolls or big rolls. A skipped roll posts its chat card at once. Check **Configure Settings → Dicer → Roll filters**. See [Roll filters](Roll-Filters).
 - **Too many dice.** Dice beyond **Maximum dice per message** (20 unless the GM changed it) are not thrown.
 - **Physical dice.** With **Rolls from physical dice** set to **Mark the card, no 3D dice**, rolls made entirely with physical dice (Pixels, manual entry) show no 3D dice. See [Physical dice](Physical-Dice).
@@ -35,6 +35,8 @@ Dicer costs nothing while no dice are on screen, but a big roll on a weak graphi
 - Use **Roll filters** to skip big rolls (a fireball's 10d6) or other players' rolls.
 
 The GM can also cap everyone with **Maximum graphics quality** and **Maximum dice per message**.
+
+A short freeze the first time a new dice look shows on your screen is the look being prepared. Dicer prepares the looks it expects ahead of time, in the background after the world loads: your own, every other player's, the damage looks, and the dice of the actors likely to roll (each player's character, the actors players own, and the tokens on the scene you are viewing). A look nobody could predict, such as one a macro names for a single roll, is still prepared on its first roll.
 
 To measure, click **Run the dice benchmark** in Dicer's settings. It throws a few test rolls on your screen only and posts nothing. **Copy summary** copies the result so you can paste it into a bug report.
 

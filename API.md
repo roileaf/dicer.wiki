@@ -1,6 +1,6 @@
 # API
 
-This page is for macro and module authors. Dicer exposes two things: `game.dice3d`, a Dice So Nice compatible object with a few Dicer-only additions, and `api.js`, a plain ES module with the `DiceSystem`, `DiceSFX` and `DiceMap` classes. The Dice So Nice part of `game.dice3d` (showing rolls, registering dice sets, the `diceSoNice*` hooks, message flags) is described in [Dice So Nice compatibility](Dice-So-Nice-Compatibility). This page covers what Dicer adds on top: roll areas, inside flares, effect previews, the benchmark, the `api.js` classes, the hook Dicer fires itself, and the chat commands.
+This page is for macro and module authors. Dicer exposes two things: `game.dice3d`, a Dice So Nice compatible object with a few Dicer-only additions, and `api.js`, a plain ES module with the `DiceSystem`, `DiceSFX` and `DiceMap` classes. The Dice So Nice part of `game.dice3d` (showing rolls, registering dice sets, the `diceSoNice*` hooks, message flags) is described in [Dice So Nice compatibility](Dice-So-Nice-Compatibility). This page covers what Dicer adds on top: roll areas, inside flares, effect previews, the benchmark, the `api.js` classes, the hook Dicer fires itself, and the chat commands. Dicer also has a small API for modules that ship dice themes: see [Themes from your module](#themes-from-your-module).
 
 ## When the API is available
 
@@ -15,6 +15,24 @@ Hooks.once('diceSoNiceReady', (dice3d) => {
 In a macro, guard with optional chaining: `game.dice3d?.rollAreas`.
 
 Calls with bad arguments never throw: Dicer logs one console warning per member and returns a safe value (`false`, `null` or a resolved promise). Members whose names start with an underscore (`_debug`, `_preview` and so on) are internal and may change without notice.
+
+## Themes from your module
+
+Since 1.4.0 a module can ship dice themes and give actors default dice, without writing to Dicer's settings or flags. The API is `game.modules.get('dicer').api`, handed over by the `dicer.ready` hook (fired once, in Dicer's `ready`):
+
+```js
+Hooks.once('dicer.ready', (api) => {
+  api.registerTheme(theme, { moduleId });        // true when registered; the id must start with "<moduleId>."
+  api.registerDefaultProvider(moduleId, (actor) => themeId | null);
+});
+```
+
+- **Themes**: `registerTheme`, `unregisterTheme(themeId)`, `listThemes(moduleId)`. A theme has the shape of an exported Dicer theme (`{ id, name, appearance, perType?, rules?, soundMaterial?, damage? }`). Registered themes are read-only and live for the session: register them every load, on every client. Each change fires `dicer.themesChanged`.
+- **Actors**: `hasActorChoice(actor)`, `getActorTheme(actor)`, `setActorTheme(actor, themeId, { ifUnset })`, `clearActorTheme(actor)`. Pass a token's actor to read or set what that token itself carries.
+- **Default providers**: Dicer asks them, in registration order, only for an actor nobody picked dice for. The answer is never written to the actor, so removing your module leaves nothing behind. A roll from a token passes that token's actor (an unlinked token's own), so a provider can tell a summoned creature apart.
+- **Preloading**: nothing to do for actor themes and provider defaults. Dicer compiles ahead the looks of the actors likely to roll (each player's character, the actors players own, the tokens on the viewed scene), and only the themes those actors resolve to. For a theme you apply some other way, call `api.warmThemes([themeId, ...])` (1.4.3; returns how many ids name a theme). Be selective: each theme is a shader compile on every client.
+
+The full reference, with a worked example, is [THEME-API.md](https://github.com/roileaf/dicer/blob/main/THEME-API.md) in the repository.
 
 ## Roll areas
 
