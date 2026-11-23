@@ -17,6 +17,7 @@ This is usually on purpose:
 
 - **Hidden rolls.** A blind roll, a GM-only roll or a whisper you are not part of shows you no dice, no effects and no pet reaction, so nothing gives away the result. If the GM turns on **Show ghost dice for hidden rolls**, you see neutral blank dice instead, which tell you a hidden roll happened but never its result. With **Themed ghost dice** also on, those blank dice wear the roller's own dice look, so you can tell who rolled, never what.
 - **Roll filters.** Your **Roll filters** (or the GM's world default) may skip some kinds of roll, such as initiative, roll tables, other players' rolls or big rolls. A skipped roll posts its chat card at once. Check **Configure Settings → Dicer → Roll filters**. See [Roll filters](Roll-Filters).
+- **A shared screen (Monk's Common Display).** With Common Display's **Hide UI** on, Dicer before 1.4.6 showed no dice on the display. Update Dicer; nothing needs to be set.
 - **Too many dice.** Dice beyond **Maximum dice per message** (20 unless the GM changed it) are not thrown.
 - **Physical dice.** With **Rolls from physical dice** set to **Mark the card, no 3D dice**, rolls made entirely with physical dice (Pixels, manual entry) show no 3D dice. See [Physical dice](Physical-Dice).
 
