@@ -130,6 +130,7 @@ Status is Works, Works with gaps or Not supported. One row per package surveyed.
 | pf2e-dsn-persistent-bridge | Not supported | Needs `persistent`, `pendingThrows` and `box` internals. |
 | pf2e-dice-flavor-fix | Works | Adds colorsets and reads `exports.COLORSETS`. |
 | ember | Works with gaps | The hook works. The moon-phase shader uniform has no effect. |
+| ember-lunar-dice | Untested | It requires Dice So Nice, so Foundry will not activate it: the GM ticks it under **Installed dice** in the theme browser and reloads (see [Module dice sets](Module-Dice-Sets)). Since 1.4.8 Dicer then tells its dice Ember's moon phases, which Ember itself only does while Dice So Nice is active. Not yet tried with the module itself: reports are welcome. |
 | midi-qol | Works | `showForRoll`, `isEnabled` and `config`. |
 | Dice So Nice special effects (DiceSFX) | Works | Classes added through `game.dice3d.addSFXMode` (with `DiceSFX` from `/modules/dicer/api.js`) play when a rule matches. Path imports of DSN's own `api.js` remain a gap. |
 | pf2e-toolbelt | Works | Hooks and `animateRoll`. |
