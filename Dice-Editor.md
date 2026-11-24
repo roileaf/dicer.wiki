@@ -37,7 +37,7 @@ These handle one look. To share whole themes, use **Export** and **Import** in t
 - **Metal**, with a **Finish**: **Polished**, **Brushed**, **Antique**, **Copper patina** or **Battle-worn**. The patina and battle-worn finishes use the second colour for the verdigris or grime.
 - **Marble**
 - **Pearl**
-- **Iridescent**, with a **Style**: **Chameleon**, **Opal** or **Dichroic glass**. The colour shifts as the die turns.
+- **Iridescent**, with a **Style**: **Chameleon**, **Opal** or **Dichroic glass**. The colour shifts as the die turns. Dichroic glass has a **Layer lines** checkbox (1.4.10), on by default: turn it off to keep the colour turn and the sheen without the thin lines across the faces.
 - **Gemstone**, with a **Style**: **Amethyst**, **Malachite**, **Obsidian** or **Quartz**.
 - **Wood**, with a **Style**: **Oak**, **Walnut**, **Cherry** or **Ebony**.
 
@@ -94,6 +94,8 @@ With **Effects flare insides** on, crit and fumble effects reach into the die: a
 - **Fill**: **Paint**, **Gold**, **Silver**, **Enamel**, **Outline** (only the rim of each number is filled), **Holo foil** (a rainbow that shifts as the die turns) or **Glow ink** (numbers that light up, best on a dark die).
 - **Colour**: the number colour (gold and silver have their own). A colour that would be hard to read against the die is made lighter or darker automatically.
 - **Depth**, **Size** and **Thickness** sliders.
+- **Vertical position** (1.4.10): moves the numbers up or down on the face, for a font whose digits sit off centre. Icons, pips and coin faces move with them.
+- **Outline** (1.4.10): a line around each number, with an **Outline colour** and an **Outline width**. A number can then share the die's colour and still read, and it stays readable on see-through dice. It works with every fill and both reliefs, and is not the same as the **Outline** fill, which fills only the rim of the number.
 - **Relief**: **Engraved** into the die or **Raised** from it.
 - **Icon on the 20** and **Icon on the 1**: a **Starburst**, **Crown**, **Skull**, **Broken shield**, **Heart** or **Flame** instead of the number. Only d20s show icons; every other die keeps its numbers.
 - **Pips on the d6**: dots instead of numbers.
@@ -107,6 +109,7 @@ With **Effects flare insides** on, crit and fumble effects reach into the die: a
 - **Blackletter**, **Norse**, **Uncial**, **Sci-fi**, **Handwritten** and **Art Deco**. All the built-in fonts ship with Dicer under the SIL Open Font License.
 - **On this computer**: a font installed on your computer, by name (for example Georgia). Other players only see it if they have that font too.
 - **Font file**: a `.ttf`, `.otf`, `.woff` or `.woff2` file on your Foundry server, so every player gets the same digits.
+- **Fonts from a module** (1.4.10): a module can add its own fonts. They show as a row of buttons under the module's title, and picking one sets a font file.
 
 The digits of a computer font or font file are built the first time they are needed; until then dice show the serif digits. If a font cannot be used, the editor says so and the serif is shown instead.
 

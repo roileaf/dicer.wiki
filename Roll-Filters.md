@@ -87,6 +87,7 @@ Since 1.4.9, when the GM clicks **Roll All** or **Roll NPCs** in the combat trac
 - The dice of hidden combatants land in the **GM private corner** on the GM's screen (see [Roll areas](Roll-Areas)), as a second throw.
 - A very large group (more than 60 dice) is thrown as several throws, side by side.
 - Rolling initiative for one combatant is as before.
+- In Pathfinder 2e with the check dialog shown, **Roll NPCs** opens one dialog per combatant, and each roll you confirm is its own throw. With the dialog off, they are one throw.
 
 ## Good to know
 

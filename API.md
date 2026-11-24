@@ -32,6 +32,19 @@ Hooks.once('dicer.ready', (api) => {
 - **Default providers**: Dicer asks them, in registration order, only for an actor nobody picked dice for. The answer is never written to the actor, so removing your module leaves nothing behind. A roll from a token passes that token's actor (an unlinked token's own), so a provider can tell a summoned creature apart.
 - **Preloading**: nothing to do for actor themes and provider defaults. Dicer compiles ahead the looks of the actors likely to roll (each player's character, the actors players own, the tokens on the viewed scene), and only the themes those actors resolve to. For a theme you apply some other way, call `api.warmThemes([themeId, ...])` (1.4.3; returns how many ids name a theme). Be selective: each theme is a shader compile on every client.
 
+Since 1.4.10 a theme pack can also do these through the API. All are optional; a module that uses none sees no change.
+
+- **Browser tabs**: `registerBrowserTab(moduleId, { id, label, icon, filter, sort?, sections? })` and `unregisterBrowserTab(id)` add a tab of your own to the theme browser, after Dicer's.
+- **The All tab**: `registerTheme(theme, { moduleId, showInAll })`, a boolean or `(theme, date) => boolean`. While false, the theme is left out of **All** but stays on your tabs and everywhere it can be picked. For seasonal sets.
+- **Card details**: a registered theme can carry `badge` (the tag on its card), `category` and `preview` (a static image shown instead of a rendered 3D die).
+- **Themes on demand**: `registerThemeStub(moduleId, { id, name, badge?, preview?, load })` shows a card and loads the theme only when it is picked or a stored choice names it. A roll that reaches a stub not yet loaded uses the default look for that roll.
+- **Damage type map**: registered themes are listed in its dropdowns, grouped by module. Themes with `category: 'damage'` get a group right after Default.
+- **A user's default**: `getUserDefault(user)` and `setUserDefault(themeId, user)`, the same as **Use as my default** in the browser. Another user's default needs a GM.
+- **Animated materials**: `registerMaterial(moduleId, { cacheKey, beforeShaderCompile })`, or the `material` option of `registerTheme`, runs a shader hook on the dice whose look names it. Not under the safe quality tier, and never on ghost dice.
+- **Fonts**: `registerFont(moduleId, { id, label, file })`, `unregisterFont(id)` and `listFonts(moduleId)` put your fonts in the appearance editor's **Numbers** section.
+
+A look also has new fields a theme can set: `numbers.outline` (a colour) with `numbers.outlineWidth` (0 to 1), `numbers.offsetY` (-0.5 to 0.5, positive is up) and `body.streaks: false` (Dichroic glass without its layer lines).
+
 The full reference, with a worked example, is [THEME-API.md](https://github.com/roileaf/dicer/blob/main/THEME-API.md) in the repository.
 
 ## Roll areas
