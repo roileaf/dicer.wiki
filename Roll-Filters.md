@@ -78,6 +78,16 @@ Left on **Default**, a kind follows **All rolls**. The label shows what that is,
 
 When the GM turns on **Require rolling by hand**, every roll is thrown and the players' own choices do not count, with one exception: a kind the **world default** sets to **Off** is exempt, for everyone. A GM can require hand rolls and still let the NPCs' initiative roll itself, by setting **Initiative** to Off in the **World default (GM)** column.
 
+## Roll All and Roll NPCs
+
+Since 1.4.9, when the GM clicks **Roll All** or **Roll NPCs** in the combat tracker, the initiative dice of all those combatants are one throw: they appear together and tumble against each other, on every screen that sees them. There is nothing to set.
+
+- With **Physics decides the result** on, the GM does not wait for one throw after the other. Physics decides each combatant's result at once, unseen, and the dice shown land on those results.
+- Initiative you throw by hand (**Always**, or **Ask each time** answered **Throw by hand**) still comes one combatant at a time.
+- The dice of hidden combatants land in the **GM private corner** on the GM's screen (see [Roll areas](Roll-Areas)), as a second throw.
+- A very large group (more than 60 dice) is thrown as several throws, side by side.
+- Rolling initiative for one combatant is as before.
+
 ## Good to know
 
 - Filters only change what you see as 3D dice. The roll itself, its chat card and other players' screens are not affected.

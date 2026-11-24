@@ -11,7 +11,7 @@ Rolling by hand is off by default. You turn it on in **Configure Settings → Di
 
 One world setting decides who may throw at all: **Who may roll by hand** (GM): **Everyone** (the default), **Trusted players and GMs**, **GMs only** or **Nobody**. Everyone else's dice roll automatically.
 
-With **Ask each time**, a **Roll by hand?** dialog appears on each roll, naming it, with **Throw by hand** and **Roll automatically**. When several rolls come at once (a GM rolling initiative for a group, say), it also offers **Throw the rest automatically**, which rolls this one and the rest of the group automatically.
+With **Ask each time**, a **Roll by hand?** dialog appears on each roll, naming it, with **Throw by hand** and **Roll automatically**. When several rolls come at once (a GM rolling initiative for a group, say), it also offers **Throw the rest automatically**, which rolls this one and the rest of the group automatically. Since 1.4.9, initiative that **Roll All** or **Roll NPCs** rolls automatically is shown as one throw for the whole group (see [Roll filters](Roll-Filters#roll-all-and-roll-npcs)).
 
 The GM can also turn on **Require rolling by hand**: every player allowed to roll by hand always throws, whatever they chose. A kind of roll the GM sets to **Off** in the world default column of Roll filters is exempt for everyone, the GM included (the NPCs' initiative, say).
 
