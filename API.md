@@ -43,7 +43,7 @@ Since 1.4.10 a theme pack can also do these through the API. All are optional; a
 - **Animated materials**: `registerMaterial(moduleId, { cacheKey, beforeShaderCompile })`, or the `material` option of `registerTheme`, runs a shader hook on the dice whose look names it. Not under the safe quality tier, and never on ghost dice.
 - **Fonts**: `registerFont(moduleId, { id, label, file })`, `unregisterFont(id)` and `listFonts(moduleId)` put your fonts in the appearance editor's **Numbers** section.
 
-A look also has new fields a theme can set: `numbers.outline` (a colour) with `numbers.outlineWidth` (0 to 1), `numbers.offsetY` (-0.5 to 0.5, positive is up) and `body.streaks: false` (Dichroic glass without its layer lines).
+A look also has new fields a theme can set: `numbers.outline` (a colour) with `numbers.outlineWidth` (0 to 1), `numbers.offsetY` (-0.5 to 0.5, positive is up) `body.streaks: false` (Dichroic glass without its layer lines) and, since 1.4.11, `numbers.minContrast` (1.5 to 7; unset is automatic): the contrast ratio the numbers must reach on the die while `numbers.contrast` is on.
 
 The full reference, with a worked example, is [THEME-API.md](https://github.com/roileaf/dicer/blob/main/THEME-API.md) in the repository.
 

@@ -41,7 +41,7 @@ These handle one look. To share whole themes, use **Export** and **Import** in t
 - **Gemstone**, with a **Style**: **Amethyst**, **Malachite**, **Obsidian** or **Quartz**.
 - **Wood**, with a **Style**: **Oak**, **Walnut**, **Cherry** or **Ebony**.
 
-Then set the **Colour**, a **Second colour** where the material uses one, and **Roughness** (glossy to matte). Picking a style fills in matching colours, which you can still change.
+Then set the **Colour**, a **Second colour** where the material uses one, and **Roughness** (glossy to matte). Since 1.4.11 the top of the slider is really matte: above 70 % the clear coat fades out and the reflections weaken, on every material but metal and resin. Picking a style fills in matching colours, which you can still change.
 
 ### Body image
 
@@ -92,7 +92,8 @@ With **Effects flare insides** on, crit and fumble effects reach into the die: a
 ## Numbers
 
 - **Fill**: **Paint**, **Gold**, **Silver**, **Enamel**, **Outline** (only the rim of each number is filled), **Holo foil** (a rainbow that shifts as the die turns) or **Glow ink** (numbers that light up, best on a dark die).
-- **Colour**: the number colour (gold and silver have their own). A colour that would be hard to read against the die is made lighter or darker automatically.
+- **Colour**: the number colour (gold and silver have their own). A colour that would be hard to read against the die is made lighter or darker automatically while **Keep numbers readable** is on; picking a colour by hand turns it off, so the number keeps the colour you chose. Since 1.4.11 the check looks at the die as you see it: the coat's veil (strongest on pearl), the material's second colour, both colours of a swirl and the number's glow. A thin font asks for a little more contrast and bold numbers for a little less.
+- **Minimum contrast** (1.4.11): how strongly the numbers must stand out from the die, as a ratio from 1.5 to 7. **Auto** (the default) asks for 3. Setting it turns **Keep numbers readable** back on. The line under the slider says whether the numbers read well, only just, or were adjusted (and to which colour).
 - **Depth**, **Size** and **Thickness** sliders.
 - **Vertical position** (1.4.10): moves the numbers up or down on the face, for a font whose digits sit off centre. Icons, pips and coin faces move with them.
 - **Outline** (1.4.10): a line around each number, with an **Outline colour** and an **Outline width**. A number can then share the die's colour and still read, and it stays readable on see-through dice. It works with every fill and both reliefs, and is not the same as the **Outline** fill, which fills only the rim of the number.
