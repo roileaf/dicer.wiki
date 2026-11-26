@@ -6,7 +6,8 @@ A dice pet is a small creature that hops in to throw your dice, cheers on a natu
 
 Open the **Your pet** window: **Configure Settings → Dicer → Your pet**, or the **My pet** button in the theme browser.
 
-- Choose a creature: **None**, **Mimic** (a treasure chest), **Slime** or **Dragonling**.
+- Choose a creature: **None**, **Mimic** (a treasure chest), **Slime**, **Dragonling**, **Owl**, **Frog**, **Ghost**, **Mushroom**, **Floating eye**, **Pebble golem**, **Cat**, **Fox**, **Paper lantern**, **Imp**, **Clockwork robot**, **Jester doll** and, since 1.4.15, **Raven**, **Jumping spider** and **Floating skull**. Each has its own model, voice and way of cheering and sulking.
+- In a Starfinder 2e world there is one more, the **Drone** (since 1.4.15). It is not in the list in other game systems.
 - Choose its **Colour** with the colour picker, or type a hex code such as `#c9a227`.
 
 The default is a mimic in your player colour. Every change is saved at once. Below the choice, under **Pet settings**, are all your own pet settings (described on this page).
