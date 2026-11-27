@@ -131,6 +131,12 @@ When another player rolls a natural 20 (and no natural 1 in the same roll), the 
 
 Turn it off with **Pets cheer for others** (each player, in **Your pet**).
 
+## Accessories
+
+Since 1.4.16 an add-on module can put something on the pets, a seasonal hat for example. It sits on the pet's head and follows it as it moves. Dicer has none of its own: with no such module, nothing changes.
+
+Turn them off with **Pet accessories** (each player, in **Your pet**): your screen shows the pets with nothing on. Module authors: see [API](API#themes-from-your-module).
+
 ## Sounds
 
 Pets purr when petted, go "hmph" when they huff, chirp on a natural 20, whimper on a natural 1, splat, and have a voice for each damage type (see the table above). **Pet sounds** (each player, in **Your pet**) mutes them all. Pet sounds also follow **Dice sounds** and the volume settings; see [Sounds](Sounds).
@@ -157,6 +163,7 @@ With your system's reduced-motion option on, petting, the elemental reactions an
 | **Pet reactions to elemental dice** | **Your pet** | Each player |
 | **Pet moods** | **Your pet** | Each player |
 | **Pets cheer for others** | **Your pet** | Each player |
+| **Pet accessories** | **Your pet** | Each player |
 | **Pet sounds** | **Your pet** | Each player |
 
 Every per-player setting follows **Allow dice pets** and **Show dice pets**.

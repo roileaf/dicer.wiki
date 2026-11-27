@@ -142,6 +142,7 @@ In the **Your pet** window, under **Pet settings**:
 | **Pet reactions to elemental dice** | Per device | On | Resting pets react to elemental dice that land next to them (fanning away smoke, shivering, bristling, jumping). |
 | **Pet moods** | Per device | On | Pets look proud after a run of good d20s and sulk after bad ones. |
 | **Pets cheer for others** | Per device | On | Your pets cheer when other players roll a natural 20. |
+| **Pet accessories** | Per device | On | Show the things add-on modules put on pets, a seasonal hat for example. |
 | **Pet sounds** | Per device | On | Your pets' chirps, purrs and other noises. |
 
 See [Pets](Pets).

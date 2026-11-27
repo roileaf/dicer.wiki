@@ -45,6 +45,8 @@ Since 1.4.10 a theme pack can also do these through the API. All are optional; a
 - **Pet volume** (1.4.14): a registered theme can carry `pets: { volume }` (0 to 1). It scales the dice pets' voices that answer a roll of dice wearing the theme (the "ooh?", the reaction, the cheer, an elemental yelp), on top of the player's own pet volume. Petting and other sounds that answer no roll are unchanged, the quietest theme of a mixed roll wins, and it applies only where the viewer gets the theme's effects. For sets that play their own sounds on a crit.
 - **Replacing a world trigger**: a theme rule whose `id` matches a world trigger's id (`dicer.nat20`, `dicer.nat1`) replaces that trigger for dice wearing the theme; a rule with a new id adds to the world rules. A world rule's macro still runs for its roller.
 
+- **Pet accessories** (1.4.16): `registerPetAccessory(moduleId, { id, model, slot?, scale?, offset?, tilt?, bone?, kinds?, when? })` puts your `.glb` model on the dice pets' heads, a seasonal hat for example, and `unregisterPetAccessory(id)` takes it off. The model follows the pet's head as it moves. Model it upright (+Y), facing +Z, with its base at the bottom; Dicer scales it to the pet. `scale`, `offset` (in pet heights) and `tilt` (degrees) tune the fit, `bone` hangs it on another bone of the pet's model, `kinds: { cat: { ... } }` sets any of these for one pet kind, and `when(kind)` returning false takes it off. There is one slot, `head`: when several accessories are registered, the last one whose `when` is not false is worn. Every client dresses its own screen, so register on every client. Each player can hide them with **Pet accessories** in **Your pet**.
+
 A look also has new fields a theme can set: `numbers.outline` (a colour) with `numbers.outlineWidth` (0 to 1), `numbers.offsetY` (-0.5 to 0.5, positive is up) `body.streaks: false` (Dichroic glass without its layer lines) and, since 1.4.11, `numbers.minContrast` (1.5 to 7; unset is automatic): the contrast ratio the numbers must reach on the die while `numbers.contrast` is on.
 
 The full reference, with a worked example, is [THEME-API.md](https://github.com/roileaf/dicer/blob/main/THEME-API.md) in the repository.
@@ -213,6 +215,16 @@ game.dice3d.addSFXMode(MyFlash);
 - Instance: `new DiceSFX(box, dicemesh, options)` stores `box`, `dicemesh` and `options` (default `{}`); `nameLocalized` localizes `specialEffectName`; `computeScale()` returns `1` (one Dicer world unit is one die); `async play()` does nothing in the base class.
 
 Dicer guards every call into an effect class: `init()` and `play()` time out (5 and 10 seconds), and a failing class is logged once and never stops a roll from revealing.
+
+## Leaving a roll out of roll stats
+
+Since 1.4.16 a module that posts test rolls (fixed results, to show off an effect) can keep them out of **Roll stats**: create the message with the flag `dicer.noStats`.
+
+```js
+roll.toMessage({ flags: { dicer: { noStats: true } } });
+```
+
+It works only on a message a GM wrote, so a player cannot hide a real roll. The dice and effects play as usual.
 
 ## Hooks
 
