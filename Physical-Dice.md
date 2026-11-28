@@ -25,6 +25,14 @@ This is a choice for your own screen: each player picks what they see.
 
 A roll can mix physical and virtual dice, for example a d20 from Pixels and damage dice rolled by Foundry. A mixed roll is always animated, even with **Mark the card, no 3D dice**. Only a roll whose dice all came from physical dice skips the 3D dice.
 
+## Typing in the results of real dice
+
+When a die type is set to manual entry, Foundry asks for its result in a small window. Dicer draws each die there as a big faceted die (a pyramid for a d4, a cube for a d6, then a d8, d10, d12, d20 and a coin) with the number on its front face, so a new player can see which die to pick up. A die glows while you type in it and once it has a number; rerolled and exploding dice get their own die. Each player can turn this off, and pick the glow and number colours, under **Typed-in dice** in Dicer's settings.
+
+### Switching between typing in and rolling
+
+With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits beside the chat's message modes. Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button is hidden while the GM requires rolling by hand.
+
 ## Electronic dice and rolling by hand
 
 You can use electronic dice and Dicer's rolling by hand at the same time. A die type set to Pixels (or another electronic dice module that uses Foundry's own dice form) stays with it, and Dicer rolls the other dice by hand.

@@ -178,3 +178,14 @@ See [Roll areas](Roll-Areas).
 | **Dice tray** | Per device | On | A **Dice tray** button in the token controls for free rolls by hand. It only shows if you may roll by hand. |
 
 The chat dice tray's own choices (which dice show, the helper buttons, the modifier) are set with its gear button and saved per player. See [Chat dice tray](Chat-Dice-Tray).
+
+## Typed-in dice
+
+| Setting | Applies to | Default | What it does |
+| --- | --- | --- | --- |
+| **Typed-in dice button in chat** | World (GM) | Off | A keyboard button beside the chat's message modes. Each player (each browser, at a shared screen) presses it to type in the results of their real dice, and presses it again to go back to rolling. Hidden while rolling by hand is required. |
+| **Big dice when typing in results** | Per player | On | Foundry's window for typing in results draws each die as a big faceted die with the number on its front face. |
+| **Typed-in dice glow colour** | Per player | Orange | The outline and glow of those dice. |
+| **Typed-in dice number colour** | Per player | White | The colour of the numbers you type in. |
+
+See [Physical dice](Physical-Dice).
