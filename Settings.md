@@ -183,9 +183,7 @@ The chat dice tray's own choices (which dice show, the helper buttons, the modif
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
-| **Typed-in dice button in chat** | World (GM) | Off | A keyboard button beside the chat's message modes. Each player (each browser, at a shared screen) presses it to type in the results of their real dice, and presses it again to go back to rolling. Hidden while rolling by hand is required. |
-| **Big dice when typing in results** | Per player | On | Foundry's window for typing in results draws each die as a big faceted die with the number on its front face. |
-| **Typed-in dice glow colour** | Per player | Orange | The outline and glow of those dice. |
-| **Typed-in dice number colour** | Per player | White | The colour of the numbers you type in. |
+| **Typed-in dice button in chat** | World (GM) | Off | A keyboard button in the chat dice bar (beside its eraser), or right after the chat's message modes when the dice bar is not shown. Each player (each browser, at a shared screen) presses it to type in the results of their real dice, and presses it again to go back to rolling. Hidden while rolling by hand is required. |
+| **Big dice when typing in results** | Per player | On | Foundry's window for typing in results draws each die as a big faceted die in your dice theme's colours, with the number on its front face. |
 
 See [Physical dice](Physical-Dice).

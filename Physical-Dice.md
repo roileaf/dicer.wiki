@@ -27,11 +27,11 @@ A roll can mix physical and virtual dice, for example a d20 from Pixels and dama
 
 ## Typing in the results of real dice
 
-When a die type is set to manual entry, Foundry asks for its result in a small window. Dicer draws each die there as a big faceted die (a pyramid for a d4, a cube for a d6, then a d8, d10, d12, d20 and a coin) with the number on its front face, so a new player can see which die to pick up. A die glows while you type in it and once it has a number; rerolled and exploding dice get their own die. Each player can turn this off, and pick the glow and number colours, under **Typed-in dice** in Dicer's settings.
+When a die type is set to manual entry, Foundry asks for its result in a small window. Dicer draws each die there as a big faceted die (a pyramid for a d4, a cube for a d6, then a d8, d10, d12, d20 and a coin) with the number on its front face, so a new player can see which die to pick up. A die glows while you type in it and once it has a number; rerolled and exploding dice get their own die. The dice wear your own dice theme: each takes the body colours, number colour and glow of the look your 3D die of that type uses. Each player can turn the big dice off under **Typed-in dice** in Dicer's settings.
 
 ### Switching between typing in and rolling
 
-With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits beside the chat's message modes. Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button is hidden while the GM requires rolling by hand.
+With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits in the chat dice bar, beside its eraser (or right after the chat's message modes when the dice bar is not shown). Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button is hidden while the GM requires rolling by hand.
 
 ## Electronic dice and rolling by hand
 
