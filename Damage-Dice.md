@@ -59,7 +59,7 @@ Each row has:
 - **My override**: your own choice for that damage type, which wins over the world choice on your screen. The same choices, plus **None (my own dice)** to switch the damage look off for that type.
 - **Landing sound** (GM): replace the look's landing sound with any audio file on the server. The x goes back to **Built-in**.
 - **Volume** (GM): the volume of that custom landing sound, from 0 to 1.
-- **Preview**: throws a test die with that row's look, landing effect and sound. It needs the 3D dice running.
+- **Preview**: throws a test die with that row's look, landing effect and sound. It needs the 3D dice running. Since 1.5.2 this also works for a module's theme, and your custom sound for the type replaces that theme's landing sound.
 
 Press **Save** to keep your changes.
 
