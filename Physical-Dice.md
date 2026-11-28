@@ -33,6 +33,12 @@ When a die type is set to manual entry, Foundry asks for its result in a small w
 
 With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits in the chat dice bar, beside its eraser (or right after the chat's message modes when the dice bar is not shown). Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button is hidden while the GM requires rolling by hand.
 
+The button just flips **Type in my dice results**, a per-browser setting under **Typed-in dice** in Dicer's settings, so you can switch it there too.
+
+### Locking it for players (Big Bad Module Manager)
+
+With [Big Bad Module Manager](https://github.com/thejoester/bbmm) active, **Type in my dice results** gets BBMM's lock and sync icons in the settings window. A **hard lock** switches every player's dice to the locked value when they log in and keeps them there: their keyboard button shows the lock, and a change is put back. A **soft lock** only recommends a value they can still change. BBMM's locks apply to every non-GM player at once; the GM is never locked.
+
 ## Electronic dice and rolling by hand
 
 You can use electronic dice and Dicer's rolling by hand at the same time. A die type set to Pixels (or another electronic dice module that uses Foundry's own dice form) stays with it, and Dicer rolls the other dice by hand.
