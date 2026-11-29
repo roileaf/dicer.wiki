@@ -183,8 +183,8 @@ The chat dice tray's own choices (which dice show, the helper buttons, the modif
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
-| **Typed-in dice button in chat** | World (GM) | Off | A keyboard button in the chat dice bar (beside its eraser), or right after the chat's message modes when the dice bar is not shown. Each player (each browser, at a shared screen) presses it to type in the results of their real dice, and presses it again to go back to rolling. Hidden while rolling by hand is required. |
-| **Type in my dice results** | Per device | Off | This browser asks for the results of your real dice instead of rolling them; the typed-in dice button switches the same thing. Turning it off puts back what it switched, and never undoes dice set to manual in Foundry's Configure Dice. A GM can lock it for players with Big Bad Module Manager. |
+| **Typed-in dice button in chat** | World (GM) | Off | A keyboard button in the chat dice bar (beside its eraser), or right after the chat's message modes when the dice bar is not shown. Each player (each browser, at a shared screen) presses it to type in the results of their real dice, and presses it again to go back to rolling. Shown even while rolling by hand is required: typed-in dice stay typed in. |
+| **Type in my dice results** | Per device | Off | This browser asks for the results of your real dice instead of rolling them; the typed-in dice button switches the same thing. Turning it off puts back what it switched, and never undoes dice set to manual in Foundry's Configure Dice. A GM can lock it for players with Big Bad Module Manager. Needs Foundry's **Make Manual Rolls** permission (Trusted Player and up by default). |
 | **Big dice when typing in results** | Per player | On | Foundry's window for typing in results draws each die as a big faceted die in your dice theme's colours, with the number on its front face. |
 
 See [Physical dice](Physical-Dice).

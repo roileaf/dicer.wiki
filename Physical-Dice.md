@@ -31,9 +31,13 @@ When a die type is set to manual entry, Foundry asks for its result in a small w
 
 ### Switching between typing in and rolling
 
-With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits in the chat dice bar, beside its eraser (or right after the chat's message modes when the dice bar is not shown). Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button is hidden while the GM requires rolling by hand.
+With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits in the chat dice bar, beside its eraser (or right after the chat's message modes when the dice bar is not shown). Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button stays even while the GM requires rolling by hand: typed-in dice stay typed in.
 
 The button just flips **Type in my dice results**, a per-browser setting under **Typed-in dice** in Dicer's settings, so you can switch it there too.
+
+### Players need the Make Manual Rolls permission
+
+Foundry only asks a user to type in a die if they have its **Make Manual Rolls** permission, which by default only Trusted Players, Assistant GMs and GMs have. Without it, Foundry rolls the die at random and shows no window. A player without it who presses the keyboard button is told to ask the GM, and nothing switches. A GM with the button on is told once a session which players lack it. To let every player type in their dice, tick **Make Manual Rolls** for **Player** in **Game Settings → Configure Permissions**.
 
 ### Locking it for players (Big Bad Module Manager)
 
@@ -47,7 +51,7 @@ You can use electronic dice and Dicer's rolling by hand at the same time. A die 
 - **Require rolling by hand** never takes a die type away from an electronic dice module.
 - An electronic dice module with a dialog of its own (rather than Foundry's form) still turns Dicer's hand rolls off, with one warning in the browser console.
 
-Manual entry is different: **Require rolling by hand** does switch dice set to manual entry over to Dicer, and gives them back when it is turned off. See [Rolling by hand](Rolling-by-Hand).
+Manual entry is different: **Require rolling by hand** does switch dice set to manual entry in Foundry's Configure Dice over to Dicer, and gives them back when it is turned off. Dice typed in with Dicer's **Type in my dice results** (button, setting or BBMM lock) stay typed in. See [Rolling by hand](Rolling-by-Hand).
 
 ## Good to know
 
