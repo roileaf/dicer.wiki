@@ -33,7 +33,7 @@ Then it rests until your next roll. If you roll again while it is still out, it 
 
 ## Turning pets on and off
 
-- **Allow dice pets** (world, GM): turns pets off for the whole table. It is in **Configure Settings → Dicer**, under Pets.
+- **Allow dice pets** (world, GM): turns pets off for the whole table. It is in **Configure Settings → Dicer**, under Pets. Since 1.5.7, while it is off the **My pet** button in the theme browser and the **Your pet** button in Configure Settings are hidden, for the GM too.
 - **Show dice pets** (each player, in **Your pet**): hides all pets on your own screen.
 - **Pet size** (each player, in **Your pet**): how big pets are on your screen, from 0.5x to 3x, separate from **Dice size**.
 

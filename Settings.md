@@ -127,7 +127,7 @@ In the settings list this group holds only the GM's switch. Each player's pet se
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
-| **Allow dice pets** | World (GM) | On | Players' pets hop in to throw their dice and react to a natural 20 or 1. Off turns pets off for the whole table. |
+| **Allow dice pets** | World (GM) | On | Players' pets hop in to throw their dice and react to a natural 20 or 1. Off turns pets off for the whole table, and hides the **Your pet** and **My pet** buttons. |
 
 In the **Your pet** window, under **Pet settings**:
 

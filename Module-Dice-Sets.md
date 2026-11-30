@@ -22,8 +22,8 @@ A module's dice normally need the module to be active in the world. The GM can l
 What can be ticked:
 
 - **A module that only adds dice** (dice sets like The Rollsmith's). Its dice load at once.
-- **A module that does more than add dice**, such as an adventure pack that comes with its own dice (Paizo's adventure packs with The Rollsmith's dice, for example the SF2e Playtest Deluxe Adventure Pack or Seven Dooms for Sandpoint). Dicer loads only its dice: the rest of the module stays off. No wrapper add-on is needed.
-- **A Dice So Nice add-on** that requires Dice So Nice, so Foundry will not let you activate it (Dice Soup, Handyfon's Dice Addiction, Doomsong Dice, Lordu's dice, or a loader add-on such as the SF2e Playtest Dice Wrapper). Tick it and reload: Dicer runs its code so its dice show up. Its stylesheets and translations are not loaded.
+- **A module that does more than add dice**, such as an adventure pack that comes with its own dice (Paizo's adventure packs with The Rollsmith's dice, for example the SF2e Playtest Deluxe Adventure Pack or Seven Dooms for Sandpoint). Dicer loads only its dice: the rest of the module stays off. No wrapper add-on is needed, unless the module registers its dice from its own start-up code, which stays off too. Then nothing loads, and since 1.5.7 Dicer says so with a warning in the browser console (F12). Use the module's wrapper add-on instead, if it has one: for the SF2e Playtest Deluxe Adventure Pack, tick only the **SF2e Playtest Dice Wrapper**.
+- **A Dice So Nice add-on** that requires Dice So Nice, so Foundry will not let you activate it (Dice Soup, Handyfon's Dice Addiction, Doomsong Dice, Lordu's dice, or a loader add-on such as the SF2e Playtest Dice Wrapper). Tick it and reload: Dicer runs its code so its dice show up. Its stylesheets and translations are not loaded. Since 1.5.7 this includes a loader add-on that loads another, inactive module when it starts, such as the SF2e Playtest Dice Wrapper: that module's own start-up code runs too.
 
 Modules Dicer cannot load this way stay greyed out, with the reason. Activate those to use their dice.
 
