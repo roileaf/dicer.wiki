@@ -12,6 +12,18 @@ A complete reference of Dicer's settings, in the order they appear in **Configur
 
 These buttons sit at the top of **Configure Settings → Dicer**. Every player can open them; inside, the GM can also change world choices.
 
+### Theme browser
+
+Button: **Browse dice themes**. Browse built-in, world, your own and module dice themes with previews; use one as your default, for a die type, a roll type, one of your characters or a damage type; duplicate, edit, import or export your own. The GM can also publish themes to the world, set the world default theme and push a theme to every player. This is also where you choose your dice and the world default (there is no dropdown for them in the settings list). See [Themes](Themes).
+
+### Appearance editor
+
+Button: **Design your dice**. The dice editor: build a dice look layer by layer with a live turning preview and save it as one of your themes. The GM can also save it as a world theme. See [Dice editor](Dice-Editor).
+
+### Dice tray
+
+Button: **Dice tray**. Dress the tray your dice land in on the table: its shape, surface, rim and floor design. The GM also sets up the table tray everyone uses. Drag the tray's rim to move it and its corner to resize it. Since 1.5.8 its tuck button (beside the pop-out button) tucks it away: it then slides in only while dice roll, and the small tab at the bottom of the screen under it brings it back. This replaces the old **Show the dice tray** setting.
+
 ### Damage type map
 
 Button: **Edit damage dice themes**. Choose the look, colours and landing sound of each damage type's dice. Each player can set **My override** for their own dice; the GM sets the **World choice** and custom landing sounds. See [Damage dice](Damage-Dice).
@@ -27,14 +39,6 @@ Button: **Roll filters**. Choose which kinds of roll you see as 3D dice: **Initi
 ### Your pet
 
 Button: **Your pet** (also the **My pet** button in the theme browser). Pick your pet (**None**, **Mimic**, **Slime** or **Dragonling**) and its colour. Your pet is saved with your user, so it follows you to any device and comes along whatever dice you roll. The window also holds every per-device pet setting, listed under the Pets heading below. See [Pets](Pets).
-
-### Theme browser
-
-Button: **Browse dice themes**. Browse built-in, world, your own and module dice themes with previews; use one as your default, for a die type, a roll type, one of your characters or a damage type; duplicate, edit, import or export your own. The GM can also publish themes to the world, set the world default theme and push a theme to every player. This is also where you choose your dice and the world default (there is no dropdown for them in the settings list). See [Themes](Themes).
-
-### Appearance editor
-
-Button: **Design your dice**. The dice editor: build a dice look layer by layer with a live turning preview and save it as one of your themes. The GM can also save it as a world theme. See [Dice editor](Dice-Editor).
 
 ### Roll areas
 
@@ -174,6 +178,7 @@ See [Roll areas](Roll-Areas).
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
+| **Show icons on chat cards** | Per device | On | The small icons Dicer adds to a roll's chat card header (thrown by hand, decided by the dice, rolled on physical dice). Turn off if they crowd your chat theme (Doraku UI, for one). Since 1.5.8. |
 | **Chat dice tray** | Per device | On | A row of dice under the chat box: click a die to add it, right-click to remove it, hold for more, then **Roll**. Hidden while another module's dice tray is on (Dice Tray, or PF2e HUD's dice panel); each player is asked once which tray to keep. See [Chat dice tray](Chat-Dice-Tray). |
 | **Dice tray** | Per device | On | A **Dice tray** button in the token controls for free rolls by hand. It only shows if you may roll by hand. |
 

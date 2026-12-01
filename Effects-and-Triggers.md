@@ -56,7 +56,7 @@ A theme's celebration replaces the world rule of the same kind (**Natural 20** o
 
 A die with an element leaves a trail of it while it flies, and the trail fades quickly once the die settles so the number stays readable.
 
-A die gets its element from its inside first (a fire, lava, frost or storm inside), and otherwise from its damage type. Untyped damage, and dice with neither an elemental inside nor a damage type, leave no trail. Since 1.5.2 a look from a module can also name its own trail and its colours, or have none; that wins over both (see [API](API#themes-from-your-module)).
+A die gets its element from its inside first (a fire, lava, frost or storm inside), and otherwise from its damage type. Untyped damage, and dice with neither an elemental inside nor a damage type, leave no trail. Since 1.5.2 a look from a module can also name its own trail and its colours, or have none; that wins over both (see [API](API#themes-from-your-module)). Since 1.5.8 you can set it for your own themes too, with **Trail** in the dice editor (see [Dice editor](Dice-Editor#glow-light-and-trail)).
 
 | Element | Trail | Damage types |
 | --- | --- | --- |

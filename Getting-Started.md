@@ -45,7 +45,7 @@ See [Chat dice tray](Chat-Dice-Tray).
 
 All of Dicer's options are in **Configure Settings → Dicer**:
 
-- At the top are buttons that open Dicer's windows: **Damage type map**, **Trigger rules**, **Roll filters**, **Your pet**, **Theme browser**, **Appearance editor**, **Roll areas** and **Dice benchmark**.
+- At the top are buttons that open Dicer's windows: **Theme browser** and **Appearance editor** first, then **Dice tray**, **Damage type map**, **Trigger rules**, **Roll filters**, **Your pet**, **Roll areas** and **Dice benchmark**.
 - Below them, the settings are grouped under headings: General, Graphics, Sound, Effects, Damage dice, Pets, Rolling by hand, Roll areas, and Chat and dice trays.
 - Players see their own settings; settings that affect the whole world are only shown to the GM.
 

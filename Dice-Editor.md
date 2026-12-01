@@ -135,9 +135,13 @@ Face images are part of the look, so they travel with the theme. Use files every
 - **Edge strips**: **Match body**, **Paint**, **Metal** or **Glow**, with a **Strip colour** and **Strength**. Edge strips need rounded edges.
 - **d4 shape**: **Classic** (the usual pyramid, numbers at the corners) or **Crystal** (a stretched double pyramid).
 
-## Glow
+## Glow, light and trail
 
 A **Colour** and an **Intensity** make the die give off light. At zero the glow is **Off**. The **Dice glow** setting turns glow off for you on every die.
+
+**Lights the table** (since 1.5.8): clear and glowing dice cast coloured light on the table while the **Dice light** setting is on. Untick it to keep this theme's dice from lighting the table.
+
+**Trail** (since 1.5.8): the trail these dice leave as they fly. **Automatic** follows the inside and the roll's damage type (see [Effects and triggers](Effects-and-Triggers#elemental-trails)); **None** never trails; or pick any element. The **Elemental trails** setting still turns trails off on every die.
 
 ## Per die type
 
