@@ -10,7 +10,7 @@ Open the **Your pet** window: **Configure Settings → Dicer → Your pet**, or 
 - In a Starfinder 2e world there is one more, the **Drone** (since 1.4.15). It is not in the list in other game systems.
 - Choose its **Colour** with the colour picker, or type a hex code such as `#c9a227`.
 
-The default is a mimic in your player colour. Every change is saved at once. Below the choice, under **Pet settings**, are all your own pet settings (described on this page).
+Until you choose, you get a creature picked from your user, in your player colour, so a new table is not all mimics; everyone sees the same one for you. Every change is saved at once. Below the choice, under **Pet settings**, are all your own pet settings (described on this page). **Pet view** sets how you see pets on the table: **Angled** (the default, showing their faces and bodies), **From above** like the dice, or **Facing you**.
 
 If the GM has turned pets off, the window says "The GM has turned dice pets off in this world." If you have hidden pets on your screen, it tells you so.
 

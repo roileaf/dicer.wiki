@@ -77,7 +77,7 @@ Every die type was thrown 10,000 times through the real physics and the face cou
 Players allowed to roll by hand get a **Dice tray** button under the token controls. It opens a small window for free rolls, no sheet needed:
 
 1. Click a die to add it; right-click (or −) removes one.
-2. Set a **Modifier** if you need one.
+2. Set a **Modifier** if you need one. In systems with a roll helper pair, the same buttons as the [chat dice tray](Chat-Dice-Tray) sit above it: **Adv** / **Dis** (D&D 5e and similar), **Fortune** / **Misfortune** (PF2e, SF2e) or **Edge** / **Bane** (Draw Steel). Advantage throws two d20s and keeps the higher; press it again to turn it off.
 3. Choose **Who sees it**: **Everyone**, **Me and the GM**, **Only the GM (hidden from me)** or **Only me**.
 4. Press **Throw** and throw the dice by hand.
 

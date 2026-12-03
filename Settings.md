@@ -72,7 +72,7 @@ Button: **Run the dice benchmark**. Throws a few test rolls on your screen only 
 
 | Setting | Applies to | Default | What it does |
 | --- | --- | --- | --- |
-| **Graphics quality** | Per device | Auto | **Auto**, **Low**, **Medium**, **High** or **Ultra**. Auto measures your graphics card once and picks a tier. Lower is faster. If rolls stutter, Dicer lowers the tier for the rest of the session; choosing a quality here tries again at your choice. |
+| **Graphics quality** | Per device | Auto | **Auto**, **Low**, **Medium**, **High** or **Ultra**. Auto measures your graphics card once and picks a tier. Lower is faster. On Auto it also adjusts while you roll: if rolls stutter it lowers the tier, and if they run with plenty to spare it raises it one step, and remembers it. Choosing a quality here keeps your choice. |
 | **Maximum graphics quality** | World (GM) | Ultra | The highest quality tier any player in the world can use (**Low** to **Ultra**). |
 | **Pixel ratio cap** | Per device | 1.5 | Upper limit on how sharp the dice are drawn (1, 1.5 or 2). Lower is faster. Needs a reload. |
 | **Dice interiors** | Per device | On | Draws the liquid, glitter, swirl and nebula insides of resin dice. Off is faster. |
