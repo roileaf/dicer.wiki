@@ -37,7 +37,7 @@ Dicer costs nothing while no dice are on screen, but a big roll on a weak graphi
 
 The GM can also cap everyone with **Maximum graphics quality** and **Maximum dice per message**.
 
-A short freeze the first time a new dice look shows on your screen is the look being prepared. Dicer prepares the looks it expects ahead of time, in the background after the world loads: your own, every other player's, the damage looks, and the dice of the actors likely to roll (each player's character, the actors players own, and the tokens on the scene you are viewing). A look nobody could predict, such as one a macro names for a single roll, is still prepared on its first roll.
+A short freeze the first time a new dice look shows on your screen is the look being prepared. Dicer prepares the looks it expects ahead of time, in the background after the world loads: your own, every other player's, the damage looks, and the dice of the actors likely to roll (each player's character, the actors players own, and the tokens on the scene you are viewing). Module dice sets, such as those from IRL Dice Packs, are prepared the same way, with their own shaders, faces and models. A look you are editing, or the entry open in the theme browser, is prepared before you click **Throw**. A look nobody could predict, such as one a macro names for a single roll, is still prepared on its first roll.
 
 To measure, click **Run the dice benchmark** in Dicer's settings. It throws a few test rolls on your screen only and posts nothing. **Copy summary** copies the result so you can paste it into a bug report.
 
