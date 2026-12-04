@@ -44,7 +44,7 @@ Malformed calls from third-party code never throw into the caller: Dicer logs on
 | `showForRoll(roll, user, synchronize, users, blind, messageID, speaker, options)` | Throws a roll's dice outside the chat flow. Resolves `true` once the dice landed, `false` when nothing was animated on this client. With `synchronize`, other clients see it too, with the same privacy rules as chat rolls. `options.ghost` and `options.secret` (or `roll.ghost` / `roll.secret`) are honoured. |
 | `show(data, user, synchronize, users, blind)` | The legacy `{ throws: [{ dice: [{ type, result, options }] }] }` payload. `df` dice become Fate dice; `dc` is a coin. |
 | `animateRoll(roll, options)` | `showForRoll` on this client only (no sync, no message). |
-| `waitFor3DAnimationByMessageID(id)` | Resolves `true` once the chat animation for that message, and any `showForRoll` given that `messageID`, has finished. |
+| `waitFor3DAnimationByMessageID(id)` | Resolves `true` once the chat animation for that message, and any `showForRoll` given that `messageID`, has finished. Called from a `createChatMessage` hook, it waits even if that hook runs before Dicer's (1.5.14). |
 | `messageHookDisabled` | Get or set. While `true`, Dicer does not animate chat messages at all (each message still fires `diceSoNiceMessageProcessed` with `willTrigger3DRoll: false`). |
 | `setMessageUpdateHideSelector(selector)` | While rolls appended to an existing message fly, hide only the elements matching `selector` inside it instead of the whole message. `null` restores whole-message hiding. |
 | `showExtraDiceByDefault()` | The **Show extra dice** setting. |
