@@ -20,6 +20,7 @@ This is usually on purpose:
 - **A shared screen (Monk's Common Display).** With Common Display's **Hide UI** on, Dicer before 1.4.6 showed no dice on the display. Update Dicer; nothing needs to be set.
 - **Too many dice.** Dice beyond **Maximum dice per message** (20 unless the GM changed it) are not thrown.
 - **Physical dice.** With **Rolls from physical dice** set to **Mark the card, no 3D dice**, rolls made entirely with physical dice (Pixels, manual entry) show no 3D dice. See [Physical dice](Physical-Dice).
+- **Inline rolls before 1.5.13.** An inline roll typed into a chat message, such as `[[5d20]]`, threw no dice before Dicer 1.5.13. Update Dicer. A roll button such as `[[/r 1d20]]` throws its dice when clicked.
 
 ## The dice are under my character sheet
 
