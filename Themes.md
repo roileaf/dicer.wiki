@@ -124,6 +124,8 @@ The world default theme is what players' dice use when they have not chosen a th
 
 **Lock player looks** (in **Configure Settings → Dicer**) makes players' dice always use the world default, whatever they chose. It needs a world default theme, does not affect GMs, and a roll or damage type that names its own colorset or theme still gets it. While the lock is on, players see **Your GM has set everyone's dice.** in the browser and cannot change their choices.
 
+**Dice in player colours** (also in **Configure Settings → Dicer**) gives every player's dice their Foundry player colour as the main colour, on top of whatever theme they wear, so each player's dice are easy to tell apart. A roll or damage type that names its own colours or theme keeps them.
+
 Deleting the world theme that is the world default also clears the world default, so players go back to their own dice.
 
 ## Themes from other modules

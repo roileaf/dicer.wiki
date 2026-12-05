@@ -66,6 +66,7 @@ Button: **Run the dice benchmark**. Throws a few test rolls on your screen only 
 | **Show chat messages immediately** | World (GM) | Off | Roll messages appear in chat at once instead of waiting for the dice to land. The dice still animate. |
 | **Hide initiative until the dice land** | World (GM) | On | In the combat tracker, a rolled initiative stays hidden until its dice have landed. |
 | **Lock player looks** | World (GM) | Off | Players' dice always use the world default theme, whatever they chose. Needs a world default theme (set in the theme browser). GMs are not affected, and a roll or damage type that names its own colours or theme still does. |
+| **Dice in player colours** | World (GM) | Off | Every player's dice take their Foundry player colour as the main colour, whatever theme they use; the rest of the look stays. A roll or damage type that names its own colours or theme keeps them. Added in 1.5.15. |
 | **Import Dice So Nice settings** | World (GM) | On | On first load, copies each user's Dice So Nice dice colours and the world's Dice So Nice settings into Dicer. Choices already made in Dicer are kept. |
 
 ## Graphics
