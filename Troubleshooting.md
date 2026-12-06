@@ -26,6 +26,10 @@ This is usually on purpose:
 
 By default the dice are drawn under open windows. Set **Dice above windows** to **My rolls** or **All rolls** to draw them on top.
 
+## Every theme looks plain
+
+If your dice lost their looks (no glowing edges, no insides; Edgelight shows as black dice with white numbers) while plain colours still show, a dice shader failed to compile on your computer and Dicer switched to plain dice for the session to stay safe. The console (F12) then shows **dicer: a dice shader failed to compile** or **dice shaders keep failing**. Before 1.5.16, Ember Lunar Dice caused this on some computers, such as Apple Silicon Macs: update Dicer. If it still happens, send the full console message with your bug report (see [Reporting a bug](#reporting-a-bug)).
+
 ## Rolls are slow or stutter
 
 Dicer costs nothing while no dice are on screen, but a big roll on a weak graphics card can stutter. Dicer notices this and lowers its graphics quality for the rest of the session on its own ("Dicer lowered the dice graphics quality for this session to keep rolls smooth."). To make it lighter yourself, in **Configure Settings → Dicer**:
