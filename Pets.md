@@ -34,7 +34,8 @@ Then it rests until your next roll. If you roll again while it is still out, it 
 ## Turning pets on and off
 
 - **Allow dice pets** (world, GM): turns pets off for the whole table. It is in **Configure Settings → Dicer**, under Pets. Since 1.5.7, while it is off the **My pet** button in the theme browser and the **Your pet** button in Configure Settings are hidden, for the GM too.
-- **Show dice pets** (each player, in **Your pet**): hides all pets on your own screen.
+- **Show dice pets** (each player, in **Your pet**): hides all pets on your own screen. **Show other players' pets** keeps only your own.
+- **For another player** (GM, since 1.5.17): in **Your pet**, pick the player at the top; **Show dice pets** and **Show other players' pets** appear for them. What the GM sets wins over the player's own choice, so a stream or display user with no settings menu can show no pets. Their other pet settings stay theirs.
 - **Pet size** (each player, in **Your pet**): how big pets are on your screen, from 0.5x to 3x, separate from **Dice size**.
 
 ## Where pets rest
@@ -154,7 +155,7 @@ With your system's reduced-motion option on, petting, the elemental reactions an
 | Setting | Where | Who |
 | --- | --- | --- |
 | **Allow dice pets** | **Configure Settings → Dicer**, under Pets | World (GM) |
-| **Show dice pets** | **Your pet** | Each player |
+| **Show dice pets** | **Your pet** | Each player (a GM can turn it off for them) |
 | **Pet size** | **Your pet** | Each player |
 | **Where pets rest** | **Your pet** | Each player |
 | **How long pets stay** | **Your pet** | Each player |
