@@ -13,6 +13,10 @@ One world setting decides who may throw at all: **Who may roll by hand** (GM): *
 
 With **Ask each time**, a **Roll by hand?** dialog appears on each roll, naming it, with **Throw by hand** and **Roll automatically**. When several rolls come at once (a GM rolling initiative for a group, say), it also offers **Throw the rest automatically**, which rolls this one and the rest of the group automatically. Since 1.4.9, initiative that **Roll All** or **Roll NPCs** rolls automatically is shown as one throw for the whole group (see [Roll filters](Roll-Filters#roll-all-and-roll-npcs)).
 
+### The dice mode switch
+
+Since 1.5.20, with **Dice mode switch in chat** on (a GM setting), each player has a button in the chat dice bar that steps through **rolled for you** (white dice), **typed in** from real dice (red keyboard) and **thrown by hand** (orange hand). Thrown by hand sets your **All rolls** to **Always**, so clicking a damage roll or a save on a sheet puts exactly those dice in your hand; rolled for you sets it to **Off**. The button shows Ask each time as thrown by hand too. Idea from T4zzM4nn.
+
 The GM can also turn on **Require rolling by hand**: every player allowed to roll by hand always throws, whatever they chose. A kind of roll the GM sets to **Off** in the world default column of Roll filters is exempt for everyone, the GM included (the NPCs' initiative, say).
 
 ### Which dice are thrown
@@ -30,6 +34,8 @@ When a roll starts, its dice float in your roll area with the hint "Grab the dic
 1. **Grab** the dice with the mouse (or a finger).
 2. **Shake** to rattle them. A harder shake gives them more spin.
 3. **Flick**: let go while the pointer is still moving, and the dice fly the way you flicked, as fast as you flicked. A gentle release is a gentle toss.
+
+The bar under the dice shows the roll's formula, and since 1.5.20 its flat bonus (**+2** for 1d6 + 2) floats beside the held dice until you grab them. A formula Dicer cannot add up safely (a product, a function) shows no bonus.
 
 While you hold the dice they stay inside your roll area, and Foundry's windows (such as the sheet you rolled from) fade so they are not in the way.
 

@@ -31,9 +31,9 @@ When a die type is set to manual entry, Foundry asks for its result in a small w
 
 ### Switching between typing in and rolling
 
-With **Typed-in dice button in chat** on (a GM setting, off by default), a keyboard button sits in the chat dice bar, beside its eraser (or right after the chat's message modes when the dice bar is not shown). Pressing it sets every die type in this browser to manual entry; pressing it again puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button stays even while the GM requires rolling by hand: typed-in dice stay typed in.
+With **Dice mode switch in chat** on (a GM setting, off by default; called **Typed-in dice button in chat** before 1.5.20), a button sits in the chat dice bar, beside its eraser (or right after the chat's message modes when the dice bar is not shown). Since 1.5.20 each click steps to the next way your rolls are made: **rolled for you** (white dice), **typed in** (red keyboard) and **thrown by hand** (orange hand; see [Rolling by hand](Rolling-by-Hand#the-dice-mode-switch)). Players who may not roll by hand get only the first two, and while the GM requires rolling by hand there is no rolled-for-you step. Typed in sets every die type in this browser to manual entry; leaving it puts each die type back the way it was (dice on Pixels or another electronic dice module keep theirs, and rolling by hand comes back). It is per browser, so at a shared laptop one player can type in their rolls while the next lets them roll. The button stays even while the GM requires rolling by hand: typed-in dice stay typed in.
 
-The button just flips **Type in my dice results**, a per-browser setting under **Typed-in dice** in Dicer's settings, so you can switch it there too.
+The typed-in step is **Type in my dice results**, a per-browser setting under **Typed-in dice** in Dicer's settings, so you can switch it there too.
 
 ### Players need the Make Manual Rolls permission
 
