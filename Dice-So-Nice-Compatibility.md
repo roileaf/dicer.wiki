@@ -49,6 +49,7 @@ Malformed calls from third-party code never throw into the caller: Dicer logs on
 | `setMessageUpdateHideSelector(selector)` | While rolls appended to an existing message fly, hide only the elements matching `selector` inside it instead of the whole message. `null` restores whole-message hiding. |
 | `showExtraDiceByDefault()` | The **Show extra dice** setting. |
 | `config` | A live, read-only view: `enabled`, `maxDice`, `hideAfterRoll`, `showGhostDice`, `immediatelyDisplayChatMessages`. Writes are ignored. |
+| `game.settings.get('dice-so-nice', 'immediatelyDisplayChatMessages')` | Since 1.5.21, answers with Dicer's own **Immediately display chat messages**, for modules that read Dice So Nice's setting directly (Monk's TokenBar). Before, the read threw without Dice So Nice. |
 | `getScreenPosition(vec3)` | A point in dice space as page pixels `{ x, y }`. |
 | `canvas` | The dice canvas element, or `null`. |
 | `enableDebugMode()` | Logs the gate's and `showForRoll`'s decisions and the message hooks to the console (debug level). |
