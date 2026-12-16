@@ -25,7 +25,7 @@ This is usually on purpose:
 
 ## The dice are under my character sheet
 
-By default the dice are drawn under open windows. Set **Dice above windows** to **My rolls** or **All rolls** to draw them on top.
+By default the dice are drawn under open windows. Set **Dice above windows** to **My rolls** or **All rolls** to draw them on top. Before 1.5.23, **All rolls** only took effect after a page load once the setting was changed again, and **My rolls** did not lift rolls made from a sheet or the chat box; update Dicer.
 
 ## Every theme looks plain
 
