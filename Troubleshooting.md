@@ -19,6 +19,7 @@ This is usually on purpose:
 - **Roll filters.** Your **Roll filters** (or the GM's world default) may skip some kinds of roll, such as initiative, roll tables, other players' rolls or big rolls. A skipped roll posts its chat card at once. Check **Configure Settings → Dicer → Roll filters**. See [Roll filters](Roll-Filters).
 - **A shared screen (Monk's Common Display).** With Common Display's **Hide UI** on, Dicer before 1.4.6 showed no dice on the display. Update Dicer; nothing needs to be set.
 - **Monk's TokenBar roll requests before 1.5.21.** After a player rolled a request, the card stayed blank (no result, no success marks) and the GM never saw the roll. Update Dicer.
+- **Results inside the usage card before 1.5.24.** With dnd5e chat card summaries (Bugbear's Mechanics shows attack and damage results this way), the result inside the usage card showed before the dice landed. Update Dicer.
 - **Too many dice.** Dice beyond **Maximum dice per message** (20 unless the GM changed it) are not thrown.
 - **Physical dice.** With **Rolls from physical dice** set to **Mark the card, no 3D dice**, rolls made entirely with physical dice (Pixels, manual entry) show no 3D dice. See [Physical dice](Physical-Dice).
 - **Inline rolls before 1.5.13.** An inline roll typed into a chat message, such as `[[5d20]]`, threw no dice before Dicer 1.5.13. Update Dicer. A roll button such as `[[/r 1d20]]` throws its dice when clicked.
