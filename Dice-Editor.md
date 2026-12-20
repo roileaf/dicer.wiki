@@ -133,7 +133,7 @@ Face images are part of the look, so they travel with the theme. Use files every
 
 - **Sharpness**: five steps, **Sharp**, **Crisp**, **Soft**, **Round** and **Very round**.
 - **Edge strips**: **Match body**, **Paint**, **Metal** or **Glow**, with a **Strip colour** and **Strength**. Edge strips need rounded edges.
-- **d4 shape**: **Classic** (the usual pyramid, numbers at the corners) or **Crystal** (a stretched double pyramid).
+- **d4 shape**: **Classic** (the usual pyramid: three numbers on each face, one at each corner, and the number at the top point is the roll; before 1.5.27 it showed one number per face, the result hidden underneath) or **Crystal** (a stretched double pyramid).
 
 ## Glow, light and trail
 
