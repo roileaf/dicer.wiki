@@ -43,7 +43,7 @@ Malformed calls from third-party code never throw into the caller: Dicer logs on
 | `isEnabled()` | `true` when 3D dice are on for this client (the **Enable 3D dice** setting). |
 | `showForRoll(roll, user, synchronize, users, blind, messageID, speaker, options)` | Throws a roll's dice outside the chat flow. Resolves `true` once the dice landed, `false` when nothing was animated on this client. With `synchronize`, other clients see it too, with the same privacy rules as chat rolls. `options.ghost` and `options.secret` (or `roll.ghost` / `roll.secret`) are honoured. |
 | `show(data, user, synchronize, users, blind)` | The legacy `{ throws: [{ dice: [{ type, result, options }] }] }` payload. `df` dice become Fate dice; `dc` is a coin. |
-| `animateRoll(roll, options)` | `showForRoll` on this client only (no sync, no message). |
+| `animateRoll(roll, { author, speaker }, { messageMode })` | `showForRoll` without a message. A `messageMode` of public, gm or blind shows on every client, like Dice So Nice 6 (gm: the GMs and the author; blind: the GMs). `self`, no `messageMode`, or the older `(roll, { ghost, secret, blind })` stays on this client (before 1.5.28 every call stayed local). |
 | `waitFor3DAnimationByMessageID(id)` | Resolves `true` once the chat animation for that message, and any `showForRoll` given that `messageID`, has finished. Called from a `createChatMessage` hook, it waits even if that hook runs before Dicer's (1.5.14). |
 | `messageHookDisabled` | Get or set. While `true`, Dicer does not animate chat messages at all (each message still fires `diceSoNiceMessageProcessed` with `willTrigger3DRoll: false`). |
 | `setMessageUpdateHideSelector(selector)` | While rolls appended to an existing message fly, hide only the elements matching `selector` inside it instead of the whole message. `null` restores whole-message hiding. |
@@ -134,7 +134,7 @@ Status is Works, Works with gaps or Not supported. One row per package surveyed.
 | ember-lunar-dice | Untested | It requires Dice So Nice, so Foundry will not activate it: the GM ticks it under **Installed dice** in the theme browser and reloads (see [Module dice sets](Module-Dice-Sets)). Since 1.4.8 Dicer then tells its dice Ember's moon phases, which Ember itself only does while Dice So Nice is active. Not yet tried with the module itself: reports are welcome. |
 | midi-qol | Works | `showForRoll`, `isEnabled` and `config`. |
 | Dice So Nice special effects (DiceSFX) | Works | Classes added through `game.dice3d.addSFXMode` (with `DiceSFX` from `/modules/dicer/api.js`) play when a rule matches. Path imports of DSN's own `api.js` remain a gap. |
-| pf2e-toolbelt | Works | Hooks and `animateRoll`. |
+| pf2e-toolbelt | Works | Hooks and `animateRoll`. Target Helper saves show to every player from 1.5.28 (before, only the GM saw them). |
 | pf2e-visioner | Works with gaps | Reads `dice3d.box`, which is empty. Dice work; the feature that reads `box` does not. |
 | pf2e-auto-action-tracker | Works | `waitFor3DAnimationByMessageID`. |
 | aoe-easy-resolve, draw-steel-combat-tools, pf2e-aztecs-template-wizard, pf2e-combater, pf2e-flatcheck-helper | Works | `showForRoll` only. |
